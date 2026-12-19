@@ -413,7 +413,7 @@
     btn.style.setProperty("--c", WARNA[i % WARNA.length]);
     btn.setAttribute("aria-label", "Mata nomor " + no + ", sentuh untuk membuka foto penuhnya");
     btn.innerHTML =
-      '<img src=window.__ASSETS__['mata-'+pad(no)+'.jpg'] alt="Potongan mata nomor ' + no + '">' +
+      '<img src="' + window.__ASSETS__['mata-'+pad(no)+'.jpg'] + '" alt="Potongan mata nomor ' + no + '">' +
       '<span class="mata-no">' + no + '</span>' +
       '<span class="cek" aria-hidden="true">&#10003;</span>' +
       '<span class="nama-kecil">' + anak[0] + '</span>';
